@@ -1,0 +1,5 @@
+[project]
+name = "fuben-eki-nlp"
+version = "0.1.0"
+description = "NLP-based adaptive critical-thinking learning system"
+requires-python = ">=3.10"
