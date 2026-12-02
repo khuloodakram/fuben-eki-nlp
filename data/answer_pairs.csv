@@ -1,0 +1,5 @@
+text,label
+"RAM loses its contents without power",1
+"RAM retains data without power",0
+"a stack removes the newest item first",1
+"a stack removes the oldest item first",0
